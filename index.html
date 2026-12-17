@@ -1,0 +1,290 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Davanshi Rajput | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f8ff;
+    color: #183153;
+    line-height: 1.7;
+}
+
+header {
+    background: #071d49;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #66b3ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #66b3ff;
+}
+
+.hero {
+    min-height: 420px;
+    background: linear-gradient(135deg, #071d49, #1261a0);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 12px 0;
+}
+
+.hero h2 {
+    color: #9ed1ff;
+    font-size: 22px;
+}
+
+.hero p {
+    margin: 15px auto 25px;
+    max-width: 550px;
+}
+
+.btn {
+    display: inline-block;
+    background: #66b3ff;
+    color: #071d49;
+    padding: 11px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 65px 8%;
+}
+
+.section-title {
+    text-align: center;
+    color: #0755a5;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.about {
+    text-align: center;
+    max-width: 750px;
+    margin: auto;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+    border-bottom: 3px solid #2585d8;
+}
+
+.card h3 {
+    color: #0755a5;
+    margin-bottom: 10px;
+}
+
+.education {
+    text-align: center;
+    background: #e4f0ff;
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.contact {
+    text-align: center;
+    background: #e4f0ff;
+}
+
+.contact a {
+    color: #0755a5;
+    font-weight: bold;
+}
+
+footer {
+    background: #071d49;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width:600px) {
+    header {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Davanshi.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <h2>Hello, Welcome to My Portfolio</h2>
+        <h1>I'm Davanshi Rajput</h1>
+        <h2>BSc Computer Science Student</h2>
+        <p>
+            I am a beginner in the world of technology,
+            learning programming and web development.
+            I love learning new skills and building projects.
+        </p>
+        <a href="#about" class="btn">Explore My Portfolio</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about">
+        <p>
+            Hello! My name is Davanshi Rajput.
+            I am a BSc Computer Science student at Vivek University.
+            I am interested in technology, web development
+            and programming.
+            I am continuously learning new things and
+            improving my computer skills.
+            My goal is to gain practical experience
+            and build useful projects.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">My Skills</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>HTML</h3>
+            <p>Learning how to create web pages.</p>
+        </div>
+
+        <div class="card">
+            <h3>CSS</h3>
+            <p>Learning website design and styling.</p>
+        </div>
+
+        <div class="card">
+            <h3>Computer Fundamentals</h3>
+            <p>Understanding basic computer concepts.</p>
+        </div>
+
+        <div class="card">
+            <h3>Problem Solving</h3>
+            <p>Developing logical thinking skills.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Personal Portfolio Website</h3>
+            <p>
+                My first web development project,
+                created using HTML and CSS.
+            </p>
+            <p><strong>Technology:</strong> HTML, CSS</p>
+        </div>
+
+        <div class="card">
+            <h3>Future Projects</h3>
+            <p>
+                I am learning new technologies
+                and will add more projects here.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="education">
+    <h2 class="section-title">Education</h2>
+    <div class="education">
+        <h3>Bachelor of Science (BSc)</h3>
+        <p>Computer Science</p>
+        <p>Vivek University</p>
+        <p>Currently Pursuing</p>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <p>Thank you for visiting my portfolio!</p>
+    <p>Feel free to connect with me.</p>
+    <p>GitHub:
+        <a href="https://github.com/davanshirajput-cs"
+           target="_blank">Visit My GitHub</a>
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Davanshi Rajput | My Personal Portfolio</p>
+</footer>
+
+</body>
+</html>
+
+HTML
